@@ -1,0 +1,16 @@
+# AI Student Lecture Monitor: Python 3.12 
+# For GPU training/inference install torch and torchvision first from https://pytorch.org (the default PyPI Windows wheel is CPU only)
+numpy
+pandas
+scikit-learn
+joblib
+opencv-python
+mediapipe
+ultralytics==8.4.215
+torch
+torchvision
+streamlit
+imagehash
+Pillow
+matplotlib
+roboflow
